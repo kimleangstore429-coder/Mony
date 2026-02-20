@@ -1,0 +1,6 @@
+file = open("file.txt","w")
+file.write("ah dog thailane\n")
+file.write("dei mak pa u tuk nv ng men. \n")
+file.write("This is dog thailane\n")
+file.close()
+print("Write job is gone!")

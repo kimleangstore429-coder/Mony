@@ -1,0 +1,7 @@
+print("Hello!")
+print("     What is your name?")
+#username=str=input("    What is your name?\n")
+#username=input("Enter username")
+#print("username")
+username=input()
+print(f'Hello,"{username}"')
